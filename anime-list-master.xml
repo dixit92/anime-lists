@@ -53379,6 +53379,9 @@
   </anime>
   <anime anidbid="19242" tvdbid="305089" defaulttvdbseason="4" episodeoffset="" tmdbtv="65942" tmdbseason="1" tmdboffset="66" tmdbid="" imdbid="">
     <name>Re:Zero kara Hajimeru Isekai Seikatsu (2026)</name>
+    <mapping-list>
+      <mapping anidbseason="0" tvdbseason="0" start="1" end="19" offset="70"/>
+    </mapping-list>
   </anime>
   <anime anidbid="19248" tvdbid="355774" defaulttvdbseason="4" episodeoffset="12" tmdbtv="86031" tmdbseason="4" tmdboffset="12" tmdbid="" imdbid="">
     <name>Dr. Stone: Science Future (2025)</name>
