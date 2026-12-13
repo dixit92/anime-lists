@@ -51469,6 +51469,9 @@
   </anime>
   <anime anidbid="18562" tvdbid="431162" defaulttvdbseason="2" episodeoffset="" tmdbtv="220542" tmdbseason="1" tmdboffset="24" tmdbid="" imdbid="">
     <name>Kusuriya no Hitorigoto (2025)</name>
+    <mapping-list>
+      <mapping anidbseason="0" tvdbseason="0" start="1" end="26" offset="24"/>
+    </mapping-list>
   </anime>
   <anime anidbid="18563" tvdbid="422728" defaulttvdbseason="2" episodeoffset="" tmdbtv="206630" tmdbseason="2" tmdboffset="" tmdbid="" imdbid="">
     <name>Sasaki to P-chan Season 2</name>
@@ -53930,6 +53933,9 @@
   </anime>
   <anime anidbid="19444" tvdbid="431162" defaulttvdbseason="3" episodeoffset="" tmdbtv="220542" tmdbseason="1" tmdboffset="48" tmdbid="" imdbid="">
     <name>Kusuriya no Hitorigoto (2026)</name>
+    <mapping-list>
+      <mapping anidbseason="0" tvdbseason="0" start="1" end="10" offset="51"/>
+    </mapping-list>
   </anime>
   <anime anidbid="19445" tvdbid="384541" defaulttvdbseason="2" episodeoffset="" tmdbtv="105248" tmdbseason="2" tmdboffset="" tmdbid="" imdbid="">
     <name>Cyberpunk: Edgerunners II</name>
