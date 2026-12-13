@@ -48802,6 +48802,7 @@
   <anime anidbid="17617" tvdbid="424536" defaulttvdbseason="1" episodeoffset="" tmdbtv="209867" tmdbseason="1" tmdboffset="" tmdbid="" imdbid="">
     <name>Sousou no Frieren</name>
     <mapping-list>
+      <mapping anidbseason="0" tvdbseason="0" start="1" end="12" offset="0"/>
       <mapping anidbseason="0" tvdbseason="0" start="13" end="18" offset="3">;19-15;</mapping>
     </mapping-list>
   </anime>
