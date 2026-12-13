@@ -48797,6 +48797,9 @@
   </anime>
   <anime anidbid="17617" tvdbid="424536" defaulttvdbseason="1" episodeoffset="" tmdbtv="209867" tmdbseason="1" tmdboffset="" tmdbid="" imdbid="">
     <name>Sousou no Frieren</name>
+    <mapping-list>
+      <mapping anidbseason="0" tvdbseason="0" start="13" end="18" offset="3">;19-15;</mapping>
+    </mapping-list>
   </anime>
   <anime anidbid="17618" tvdbid="" defaulttvdbseason="" episodeoffset="" tmdbtv="" tmdbseason="" tmdboffset="" tmdbid="" imdbid="">
     <name>Sekai Meisaku Gekijou Kanketsu Ban: Porphy no Nagai Tabi</name>
@@ -52376,6 +52379,9 @@
   </anime>
   <anime anidbid="18886" tvdbid="424536" defaulttvdbseason="2" episodeoffset="" tmdbtv="209867" tmdbseason="1" tmdboffset="28" tmdbid="" imdbid="">
     <name>Sousou no Frieren (2026)</name>
+    <mapping-list>
+      <mapping anidbseason="0" tvdbseason="0" start="1" end="5" offset="21"/>
+    </mapping-list>
   </anime>
   <anime anidbid="18887" tvdbid="" defaulttvdbseason="" episodeoffset="" tmdbtv="" tmdbseason="" tmdboffset="" tmdbid="" imdbid="">
     <name>Early English With Doraemon</name>
