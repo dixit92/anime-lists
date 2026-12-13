@@ -26563,6 +26563,9 @@
   </anime>
   <anime anidbid="9496" tvdbid="275611" defaulttvdbseason="1" episodeoffset="" tmdbtv="65614" tmdbseason="1" tmdboffset="" tmdbid="" imdbid="">
     <name>Witch Craft Works</name>
+    <mapping-list>
+      <mapping anidbseason="0" tvdbseason="0" start="1" end="6" offset="1"/>
+    </mapping-list>
   </anime>
   <anime anidbid="9497" tvdbid="other" defaulttvdbseason="" episodeoffset="" tmdbtv="" tmdbseason="" tmdboffset="" tmdbid="" imdbid="">
     <name>Chokin Senshi Cashman</name>
